@@ -2,7 +2,7 @@
 
 Default: `128`.
 
-'Fixed' height to be considered when packing. Could be given either as exact Number of pixels, or String with relative size (like "50%). Relative size will be calculated according to container (virtual group or `<juicy-tile-list>` itself) size, preferably also 'fixed'.
+'Fixed' height to be considered when packing. Could be given either as exact Number of pixels, or String with relative size (like `"50%"`). Relative size will be calculated according to container (virtual group or `<juicy-tile-list>` itself) size, preferably also 'fixed'.
 
 ### `heightAuto`
 
